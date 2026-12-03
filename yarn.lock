@@ -3681,6 +3681,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@tidepool/uploader-common@npm:0.1.0":
+  version: 0.1.0
+  resolution: "@tidepool/uploader-common@npm:0.1.0"
+  dependencies:
+    bows: 1.7.2
+    lodash: 4.18.1
+    sundial: 1.7.6
+  checksum: 12e1fe399bbbf0def7ec24762ee95a6cc9cd4abb809fb2773bf3e06b670dec733c866f0ba2499d9ef92c8c06eabb398d210434c8886647586dd75750314cedde
+  languageName: node
+  linkType: hard
+
 "@tybys/wasm-util@npm:^0.10.3":
   version: 0.10.4
   resolution: "@tybys/wasm-util@npm:0.10.4"
@@ -10800,6 +10811,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"moment-timezone@npm:0.6.2":
+  version: 0.6.2
+  resolution: "moment-timezone@npm:0.6.2"
+  dependencies:
+    moment: ^2.29.4
+  checksum: ee2838659d26c094ca788cb0032dd9c584fc5f30df3d491ab385f32d01f16f7cf26339fa9d6a843f1c23420c72d283071911a8c86138740b68b381d9d78527d6
+  languageName: node
+  linkType: hard
+
 "moment-timezone@npm:0.6.6":
   version: 0.6.6
   resolution: "moment-timezone@npm:0.6.6"
@@ -14150,6 +14170,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"sundial@npm:1.7.6":
+  version: 1.7.6
+  resolution: "sundial@npm:1.7.6"
+  dependencies:
+    moment-timezone: 0.6.2
+  checksum: 7cacba1f6d44fd32de77074d53cba96262bf673093d335b6de3d23d715b10ae319f5b6fed218d8b0631b0e1c5be791e4d3e8f5e13679b2443a9f7c02392678bd
+  languageName: node
+  linkType: hard
+
 "sundial@npm:1.7.7":
   version: 1.7.7
   resolution: "sundial@npm:1.7.7"
@@ -14409,6 +14438,7 @@ __metadata:
     "@mui/icons-material": 9.5.0
     "@mui/material": 9.5.0
     "@react-keycloak/web": 3.4.0
+    "@tidepool/uploader-common": 0.1.0
     async: 2.6.4
     babel-jest: 30.5.2
     babel-loader: 10.1.1
