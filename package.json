@@ -98,7 +98,7 @@
     "redux-thunk": "2.4.2",
     "rollbar": "4.1.0",
     "rollbar-sourcemap-webpack-plugin": "3.3.0",
-    "semver": "7.8.5",
+    "semver": "7.8.6",
     "source-map-support": "0.5.21",
     "sudo-prompt": "9.2.1",
     "sundial": "1.7.7",
