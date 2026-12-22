@@ -11863,7 +11863,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"plist@npm:3.1.1, plist@npm:^3.0.5, plist@npm:^3.1.0":
+"plist@npm:5.0.1":
+  version: 5.0.1
+  resolution: "plist@npm:5.0.1"
+  dependencies:
+    "@xmldom/xmldom": ^0.9.10
+    xmlbuilder: ^15.1.1
+  checksum: d25d8a361caed7620e31e5ec6fe40edf17df392c08f24a00f0a9f43b937547e963da77495ca1fb759762c9e9578ee916a11b49948881d9473947f80514ef7542
+  languageName: node
+  linkType: hard
+
+"plist@npm:^3.0.5, plist@npm:^3.1.0":
   version: 3.1.1
   resolution: "plist@npm:3.1.1"
   dependencies:
@@ -14476,7 +14486,7 @@ __metadata:
     oxlint: 1.88.0
     pako: 2.2.0
     pl2303: 0.1.1
-    plist: 3.1.1
+    plist: 5.0.1
     prop-types: 15.8.1
     react: 16.14.0
     react-dom: 16.14.0
